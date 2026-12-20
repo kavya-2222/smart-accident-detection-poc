@@ -125,17 +125,15 @@ EVT-05 (highway_crash):     S=9.23/10 [HIGH]   -> Priority SMS, repeated calls, 
 
 ---
 
-## 7. Demo and Pitch Links
+## Demo and Pitch Links
+- **Live ESP32 Hardware/UI Simulation (Wokwi):** https://wokwi.com/projects/483933223500445697
+- **Idea Submission / Pitch PDF:**
+- **Demo Video:** Not recorded for this concept-stage submission; interactive simulation and replay scripts are provided above.
 
-* **Demo Video (60–90 s screen recording):** `<PASTE_YOUTUBE_UNLISTED_OR_DRIVE_LINK>`
-* **Wokwi Live Simulation:** `https://wokwi.com/projects/483933223500445697`
-* **Submission PDF / Pitch Deck:** ``
-
----
-
-## 8. Team
-
-| Member | Role | Contributions |
-| :--- | :--- | :--- |
-| `<Name 1>` | `<Role>` | `<e.g., System architecture, severity scoring logic, submission PDF>` |
-| `<Name 2>` | `<Role>` | `<e.g., Python replay/simulation, Wokwi setup, demo video>` |
+## Team
+| Member | Role & Contributions |
+| :--- | :--- |
+| `ADAPA KAVYA SREE` | System architecture, severity scoring formula, and `README.md` documentation |
+| `BHAMIDIPATI VENKATA SNIGDHA` | Python simulation & replay scripts (`sim/run_replay.py`, `sim/working_model.py`, `sample_data/`) |
+| `SAHASRA KOORA` | ESP32 Wokwi simulation & pinout wiring (`firmware/esp32_crash_detector.ino`) |
+| `MALEESE LIKHITHA SREE` | Road-safety evidence (MoRTH 2024), BOM cost breakdown, and submission PDF (`docs/`) |
