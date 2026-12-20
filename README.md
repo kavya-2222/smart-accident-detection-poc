@@ -61,8 +61,8 @@ A compact, weatherproof, externally mountable ESP32-based unit that attaches to 
 
 ```bash
 # 1. Clone the repository
-git clone <YOUR-GITHUB-REPO-URL>
-cd <YOUR-REPO-NAME>
+git clone https://github.com/kavya-2222/smart-accident-detection-poc
+cd smart-accident-detection-poc
 
 # 2. Run the 5-scenario CSV replay script
 python3 sim/run_replay.py --input sample_data/pothole_vs_crash.csv
@@ -127,7 +127,7 @@ EVT-05 (highway_crash):     S=9.23/10 [HIGH]   -> Priority SMS, repeated calls, 
 
 ## Demo and Pitch Links
 - **Live ESP32 Hardware/UI Simulation (Wokwi):** https://wokwi.com/projects/483933223500445697
-- **Idea Submission / Pitch PDF:**
+- **Idea Submission / Pitch PDF:** 
 - **Demo Video:** Not recorded for this concept-stage submission; interactive simulation and replay scripts are provided above.
 
 ## Team
