@@ -1,0 +1,6 @@
+event_id,scenario,impact_score,tilt_score,stillness_score,speed_score
+EVT-01,normal_commute,1.5,1.0,0.0,4.0
+EVT-02,speed_breaker,3.2,1.5,0.5,3.5
+EVT-03,deep_pothole,5.5,2.5,1.0,4.5
+EVT-04,low_speed_tipover,4.0,7.5,6.0,1.5
+EVT-05,highway_crash,9.5,9.0,9.5,8.5
